@@ -1,5 +1,9 @@
 # Bugs for Experiment E2
 
+## Real Bug Files
+./samples/buldLoadPhotinus (HIT01 to HIT08.java)
+
+## Rationale
 We selected our sample of software bugs using four criteria:
 
 1. **Replicability** — bugs from popular open-source projects, so source code and bug reports are easy for others to access and reproduce.
